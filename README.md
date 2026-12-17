@@ -8,4 +8,5 @@ The prototype includes a playable campaign through Ante 8, 69 Jokers, and 15 lan
 
 ## Testing
 
-The v0.4.1 build is awaiting fresh tests on an EverDrive and in ares. Public downloads are pending distribution clearance.
+- Original Nintendo 64 hardware using an EverDrive.
+- PC using the ares emulator.
