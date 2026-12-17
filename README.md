@@ -10,4 +10,4 @@ For emulation, [ares](https://ares-emu.net/download) is recommended and was test
 
 ## Current build - v0.4.1
 
-The prototype includes a playable campaign through Ante 8, 69 Jokers, and 15 languages. The title screen has a language selector, and new saves default to English.
+The prototype includes a playable campaign through Ante 8, 69 Jokers, and 15 languages. English is the default on first launch, and saved language preferences are preserved.
