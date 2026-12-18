@@ -1,6 +1,6 @@
 # Balatro N64
 
-An unofficial Nintendo 64 fan port of Balatro, built with libdragon for original hardware. The first beta lets you take the Red Deck through Ante 8, build a lineup of Jokers and save a run to finish later.
+An unofficial Nintendo 64 fan port of Balatro, built with libdragon for original hardware.
 
 The controls and menus were adapted for the N64 controller and a TV screen. Press **Z** to bring up a full-screen card description, or watch the score build as individual cards and Jokers trigger.
 
