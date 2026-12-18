@@ -4,6 +4,18 @@ An unofficial Nintendo 64 fan port of Balatro, built with libdragon for original
 
 The controls and menus were adapted for the N64 controller and a TV screen. Press **Z** to bring up a full-screen card description, or watch the score build as individual cards and Jokers trigger.
 
+## Compatibility and troubleshooting
+
+The ROM was tested on an original Nintendo 64 with an EverDrive and in [ares](https://ares-emu.net/). For emulation, we recommend ares. Other emulators and graphics plugins may show a black screen at startup or render the game incorrectly.
+
+Both Steam and Xbox app installations on Windows passed the earlier browser check. The native exporter uses a stricter file comparison. The exporter targets Windows x64.
+
+- **Installation not found?** Select the game folder itself. On Xbox, try selecting the Assets folder directly.
+- **Files differ?** Check for mods or a recent game update. If you use mods, back them up before restoring original files through your launcher.
+- **Black screen?** Open the exported .z64 file in ares and check whether the same issue occurs.
+
+For bug reports, open an Issue with the port version, PC storefront, game version and steps to reproduce. Include the exact error message or your console or emulator setup. Please keep ROMs and original game files out of reports.
+
 ## Getting started
 
 You’ll need **your own legally obtained PC copy of Balatro** and a 64-bit Windows PC with .NET Framework 4.8 for the export tool. Once you’ve saved the ROM, you can play it on your N64 or in ares without running the exporter again.
@@ -44,18 +56,6 @@ Use the D-pad or analog stick to move, **A** to confirm and **B** to go back.
 | Start | Open the help menu |
 
 In the shop, press **A** to buy, **R** to reroll or **Z** to inspect an offer.
-
-## Compatibility and troubleshooting
-
-The v0.4.1 ROM was tested on an original Nintendo 64 with an EverDrive and in [ares](https://ares-emu.net/). For emulation, we recommend ares. Other emulators and graphics plugins may show a black screen at startup or render the game incorrectly.
-
-Both Steam and Xbox app installations on Windows passed the earlier browser check. The native exporter uses a stricter file comparison. The exporter targets Windows x64.
-
-- **Installation not found?** Select the game folder itself. On Xbox, try selecting the Assets folder directly.
-- **Files differ?** Check for mods or a recent game update. If you use mods, back them up before restoring original files through your launcher.
-- **Black screen?** Open the exported .z64 file in ares and check whether the same issue occurs.
-
-For bug reports, open an Issue with the port version, PC storefront, game version and steps to reproduce. Include the exact error message or your console or emulator setup. Please keep ROMs and original game files out of reports.
 
 ## Credits
 
