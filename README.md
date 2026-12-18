@@ -6,7 +6,7 @@ The controls and menus were adapted for the N64 controller and a TV screen. Pres
 
 ## Compatibility and troubleshooting
 
-The ROM was tested on an original Nintendo 64 with an EverDrive and in [ares](https://ares-emu.net/). For emulation, we recommend ares. Other emulators and graphics plugins may show a black screen at startup or render the game incorrectly.
+The ROM was tested on an original Nintendo 64 with an EverDrive and in [ares emulator](https://ares-emu.net/). For emulation, we recommend ares. Other emulators and graphics plugins may show a black screen at startup or render the game incorrectly.
 
 Both Steam and Xbox app installations on Windows passed the earlier browser check. The native exporter uses a stricter file comparison. The exporter targets Windows x64.
 
@@ -20,9 +20,9 @@ For bug reports, open an Issue with the port version, PC storefront, game versio
 
 You’ll need **your own legally obtained PC copy of Balatro** and a 64-bit Windows PC with .NET Framework 4.8 for the export tool. Once you’ve saved the ROM, you can play it on your N64 or in ares without running the exporter again.
 
-1. Open the repository’s **Releases** section and download the Windows exporter ZIP attached to **v0.4.1**.
-2. Extract the ZIP and run **Balatro64.exe**.
-3. Click **Choose installation folder**. For Steam, select the Balatro folder containing `Balatro.exe`. For the Xbox app, select the installation folder, `Content` or `Assets`.
+1. Open the repository’s [Releases](https://github.com/Zer00110000/balatro-n64/releases) section and download the Windows executable.
+2. Run the executable.
+3. Click **Choose installation folder and select the game folder.
 4. When verification passes, choose where to save **Balatro_N64.z64**.
 5. Copy the saved file to your EverDrive SD card or play it in [ares emulator](https://ares-emu.net/).
 
@@ -36,7 +36,7 @@ You’ll need **your own legally obtained PC copy of Balatro** and a 64-bit Wind
 - Play with animated backgrounds, moving cards, scoring effects and music adapted from the PC game.
 - Save and resume a run. Choose between 320×240 and 640×480 display modes.
 
-English is the default on first launch. To choose one of 15 languages, press **Right** on the title screen and confirm with **A**. The game remembers your choice.
+English is the default on first launch, however, you can choose from 15 languages, either via the menu or through the game settings.
 
 ## Controls
 
