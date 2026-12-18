@@ -14,14 +14,6 @@ You’ll need **your own legally obtained PC copy of Balatro** and a 64-bit Wind
 4. When verification passes, choose where to save **Balatro_N64.z64**.
 5. Copy the saved file to your EverDrive SD card or play it in [ares emulator](https://ares-emu.net/).
 
-## How verification works
-
-The Windows exporter contains an encrypted copy of the N64 ROM. It reads 59 files from your PC installation, including textures, audio, fonts and language files. Matching files supply the data needed to decrypt the ROM. The exporter checks the decrypted ROM’s integrity before opening the save dialog.
-
-Everything runs offline. Your game files stay on your computer. The check establishes file compatibility. It cannot confirm a purchase or check your Steam or Xbox account.
-
-**The reference PC version is 1.0.1o.** The exporter checks file contents, so a mod or an update that changes even one required file can prevent export. A different version number alone won’t block it. The earlier browser checker inspected file structure and could accept files that differ from this build.
-
 ## What’s playable in v0.4.1
 
 - Take on Small, Big and Boss Blinds through Ante 8 with the Red Deck.
