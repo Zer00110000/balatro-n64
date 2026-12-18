@@ -11,8 +11,8 @@ You’ll need **your own legally obtained PC copy of Balatro** and a 64-bit Wind
 1. Open the repository’s **Releases** section and download the Windows exporter ZIP attached to **v0.4.1**.
 2. Extract the ZIP and run **Balatro64.exe**.
 3. Click **Choose installation folder**. For Steam, select the Balatro folder containing `Balatro.exe`. For the Xbox app, select the installation folder, `Content` or `Assets`.
-4. When verification passes, choose where to save **Balatro_N64_v0.4.1.z64**.
-5. Copy the saved file to your EverDrive SD card or open it in ares.
+4. When verification passes, choose where to save **Balatro_N64.z64**.
+5. Copy the saved file to your EverDrive SD card or play it in [ares emulator](https://ares-emu.net/).
 
 ## How verification works
 
