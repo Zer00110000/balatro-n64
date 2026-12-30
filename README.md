@@ -28,7 +28,7 @@ You’ll need **your own legally obtained PC copy of Balatro** and a 64-bit Wind
 4. When verification passes, choose where to save **Balatro_N64.z64**.
 5. Copy the saved file to your EverDrive SD card or play it in [ares emulator](https://ares-emu.net/).
 
-## What’s playable in v0.4.1
+## What’s playable in v0.4.2
 
 - Take on Small, Big and Boss Blinds through Ante 8 with the Red Deck.
 - Build combinations from 69 Jokers, including all five Legendary Jokers.
