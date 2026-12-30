@@ -4,7 +4,7 @@ An unofficial Nintendo 64 fan port of Balatro, built with libdragon for original
 
 The controls and menus were adapted for the N64 controller and a TV screen. Press **Z** to bring up a full-screen card description, or watch the score build as individual cards and Jokers trigger.
 
-<img width="800" height="450" alt="Balatro64Preview" src="https://github.com/user-attachments/assets/5553e3cf-a1ca-4cab-bcb9-58c9ed13a3f7" />
+<img width="589" height="450" alt="Balatro64Preview" src="https://github.com/user-attachments/assets/05416a7d-89e4-47ec-a5ec-9c94057bbeb8" />
 
 ## Compatibility and troubleshooting
 
