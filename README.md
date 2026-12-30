@@ -4,6 +4,8 @@ An unofficial Nintendo 64 fan port of Balatro, built with libdragon for original
 
 The controls and menus were adapted for the N64 controller and a TV screen. Press **Z** to bring up a full-screen card description, or watch the score build as individual cards and Jokers trigger.
 
+<img width="800" height="450" alt="Balatro64Preview" src="https://github.com/user-attachments/assets/5553e3cf-a1ca-4cab-bcb9-58c9ed13a3f7" />
+
 ## Compatibility and troubleshooting
 
 The ROM was tested on an original Nintendo 64 with an EverDrive and in [ares emulator](https://ares-emu.net/). For emulation, we recommend ares. Other emulators and graphics plugins may show a black screen at startup or render the game incorrectly.
